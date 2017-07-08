@@ -10,6 +10,7 @@ cd LeverylServer
 wget --no-check-certificate https://raw.githubusercontent.com/LeverylTeam/Leveryl-LinuxIntallScript/master/install.sh
 chmod +x install.sh
 ./install.sh
+chmod +x start.sh
 ./start.sh
 ```
 And it's that Easy. ;)
