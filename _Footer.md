@@ -1,1 +1,1 @@
-<p align="center">Leveryl Wiki</p>
+***The Leveryl Wiki*** - [Click to go back to the MainPage](https://github.com/LeverylTeam/Leveryl)
