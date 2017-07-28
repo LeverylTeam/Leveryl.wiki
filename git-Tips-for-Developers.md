@@ -17,3 +17,9 @@ git reset --hard 45f4085
 git reset --soft @{1}
 git commit -m "Revert"
 ```
+
+### Sync ```foo``` branch to ```master```
+```
+git rebase master foo
+git push origin foo
+```
