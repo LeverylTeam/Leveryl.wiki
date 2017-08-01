@@ -13,7 +13,16 @@ chmod +x install.sh
 chmod +x start.sh
 ./start.sh
 ```
-And it's that Easy. ;)
+### And it's that Easy. :smile: 
+
+**But If you get the error:**
+```
+./bin/php7/bin/php: error while loading shared libraries: libltdl.so.7: cannot open shared object file: No such file or directory
+```
+**Then do:**
+```
+apt-get install libltdl7
+```
 
 ---
 
