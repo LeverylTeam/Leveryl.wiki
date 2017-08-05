@@ -8,5 +8,6 @@ __~ Enjoy Using our Spoon!__
 
 # Pages
 * **[Rules](https://github.com/LeverylTeam/Leveryl/wiki/Rules)**
+* **[Downloads](https://github.com/LeverylTeam/Leveryl/wiki/Downloads)**
 * **[Installation](https://github.com/LeverylTeam/Leveryl/wiki/Installation)**
 * **[git Tips for Developers](https://github.com/LeverylTeam/Leveryl/wiki/git-Tips-for-Developers)**
