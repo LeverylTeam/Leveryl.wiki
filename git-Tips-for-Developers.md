@@ -1,7 +1,6 @@
 ### To sync your local Repository to the remote one, Use these two commands:
 ```
-git fetch origin
-git reset --hard origin
+git fetch origin && git reset --hard origin
 
 ```
 ### To revert the last commit (only one commit):
