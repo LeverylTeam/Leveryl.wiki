@@ -26,8 +26,7 @@ apt-get install libltdl7
 ---
 
 # Windows Installation
-1. Click [Here](https://github.com/LeverylTeam/Leveryl/archive/master.zip) to download the Leveryl Source folder.
-2. Extract it to anywhere you want (e.g. Desktop\LeverylServer\).
+1. Download [Leveryl.phar](http://cortexpe.ml:8080/job/Leveryl/lastSuccessfulBuild/artifact/plugins/Leveryl/Leveryl_1.0.0.phar) and copy it to anywhere you want (e.g. Desktop\LeverylServer\).
 2. Click [Here](https://github.com/LeverylTeam/PHP7-Binaries/raw/master/PHP-7.0.14_Windows64.zip) to download the x64 PHP Binaries.
 4. Extract "PHP-7.0.14_Windows64.zip" (with 7Zip or WinRar) and put the "bin" (without "start.cmd") folder into your "LeverylServer" folder.
 5. Install Visual C++ Redistributable 2015 (If you haven't already) by clicking [here](https://www.microsoft.com/en-us/download/details.aspx?id=48145) and running the installer.
