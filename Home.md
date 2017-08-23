@@ -4,7 +4,7 @@ Anyways, You can visit the Wiki's Pages via the navigation box at the right...
 _(or you can click on the links below)_<br />
 Contributions are very welcome! 😃 
 
-__~ Enjoy Using our Spoon!__
+~ Enjoy!
 
 # Pages
 * **[Rules](https://github.com/LeverylTeam/Leveryl/wiki/Rules)**
