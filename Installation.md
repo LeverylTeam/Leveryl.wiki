@@ -1,5 +1,4 @@
 **WARNING: 32-Bit support is deprecated!**
-# Linux Installation:
 (HAS ONLY BEEN TESTED ON UBUNTU)  
 There are no guarantees of this method to be working on other distros.  
 if it does work, Do tell us. ;)  
