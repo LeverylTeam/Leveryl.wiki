@@ -1,24 +1,25 @@
-### To sync your local Repository to the remote one, Use these two commands:
-```
+<p><details><summary>Sync your local Repository to the remote one</summary>
+<code>
 git fetch origin && git reset --hard origin
+</code>
+</details></p>
 
-```
-### To revert the last commit (only one commit):
-```
+<p><details><summary>Revert the last commit (only one commit)</summary> 
+<code>
 git revert HEAD
-```
+</code>
+</details></p>
 
-### To revert multiple commits:
-Example:
-    Reverting 3 Commits after Commit: 45f4085
-```
-git reset --hard 45f4085
-git reset --soft @{1}
-git commit -m "Revert"
-```
+<p><details><summary>Revert multiple commits</summary> 
+Example: <br />
+&nbsp;&nbsp;&nbsp;&nbsp;Reverting Commits after 45f4085
+<br /><code>
+git reset --hard 45f4085 && git reset --soft @{1} && git commit -m "Revert"
+</code>
+</details></p>
 
-### Sync ```foo``` branch to ```master```
-```
-git rebase master foo
-git push origin foo
-```
+<p><details><summary>Sync <code>foo</code> branch to <code>master</code></summary>
+<code>
+git rebase master foo && git push origin foo
+</code>
+</details></p>
